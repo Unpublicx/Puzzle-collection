@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Metadata: information about the page, not shown on it -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal collection of jigsaw puzzles.">
+  <title>My Puzzle Collection</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- PAGE HEADER with the site name and the navigation menu -->
+  <header class="site-header">
+    <a class="logo" href="#top">My Puzzle Collection</a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="history.html">History of jigsaw puzzles</a></li>
+        <li><a href="To be added.html">To be added</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT: the part of the page that is unique -->
+  <main id="top">
+
+    <!-- Introduction -->
+    <section class="intro">
+      <h1>Every puzzle I have assembled, in one place</h1>
+      <p>Browse my work-in-progress jigsaw puzzles by brand, location, and status.</p>
+      <p>My puzzles are distributed between my parent's home in Greece and my own home in the Belgium.</p>
+    <p>Most puzzles are already assembled and glued, however, there are periods when I collect many at once to glue.</p>
+    </section>
+
+    <!-- Filters (only the layout for now; JavaScript will make them work later) -->
+    <section class="filters" aria-label="Puzzle filters">
+      <div class="filter-field">
+        <label for="brand">Brand</label>
+        <select id="brand">
+          <option>All</option>
+        </select>
+      </div>
+
+      <div class="filter-field">
+        <label for="location">Location</label>
+        <select id="location">
+          <option>All</option>
+        </select>
+      </div>
+
+      <div class="filter-field">
+        <label for="status">Status</label>
+        <select id="status">
+          <option>All</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Collection: one <article> per puzzle (placeholder data) -->
+    <section id="collection">
+      <h2>Collection</h2>
+      <p id="result-count" aria-live="polite"></p>
+      <!-- JavaScript (script.js) creates one card per puzzle here -->
+      <div class="card-grid" id="card-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- PAGE FOOTER -->
+  <footer class="site-footer">
+    <p>&copy; 2026 My Puzzle Collection. A web development project.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

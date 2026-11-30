@@ -1,0 +1,208 @@
+/* ---------- Colours and fonts, defined once and reused ---------- */
+:root {
+  --ink: #1d2b33;        /* text */
+  --teal: #2f6f73;       /* header, buttons */
+  --mustard: #e0a100;    /* accent */
+  --paper: #eaf4fb;      /* page background */
+  --white: #ffffff;      /* cards */
+}
+
+/* ---------- General rules for the whole page ---------- */
+* {
+  box-sizing: border-box;   /* width includes padding and border */
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+}
+
+/* Keep the content in a readable column in the centre */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  display: flex;                    /* logo and menu side by side */
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--teal);
+  color: var(--white);
+}
+
+.logo {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;                 /* remove bullet points */
+}
+
+nav a {
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a:focus {
+  border-bottom-color: var(--mustard);
+}
+
+/* ---------- Introduction ---------- */
+.intro {
+  padding: 3rem 0 1.5rem;
+}
+
+.intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.2rem;
+}
+
+.paragraph-gap {
+  margin: 0 0 1.6em;
+}
+
+/* ---------- Search and filters ---------- */
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem 1rem;
+  padding: 1rem;
+  background: var(--white);
+  border-radius: 8px;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.filters label {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.filters input,
+.filters select {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #b8c4c2;
+  border-radius: 4px;
+}
+
+/* ---------- Collection cards ---------- */
+section h2 {
+  margin-top: 2.5rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  padding: 1rem;
+  background: var(--white);
+  border-radius: 8px;
+}
+
+.card-image {
+  display: flex;                    /* centre the "Photo" text */
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  background: #d9e3e1;
+  border-radius: 4px;
+}
+
+.card h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.85rem;
+  background: transparent;
+  border-radius: 999px;
+}
+
+/* ---------- About ---------- */
+#about {
+  max-width: 65ch;                  /* about 65 characters per line */
+  padding-bottom: 2rem;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 1.25rem;
+  text-align: center;
+  color: var(--white);
+  background: var(--ink);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+/* ---------- Responsive: changes for small screens (media query) ---------- */
+@media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;         /* stack logo above the menu */
+    align-items: flex-start;
+  }
+
+  .intro h1 {
+    font-size: 1.7rem;
+  }
+}
+
+/* ---------- Card images (added with JavaScript) ---------- */
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 0.75rem;
+  background: #d9e3e1;
+  border-radius: 4px;
+}
+
+#result-count {
+  margin: 0 0 1rem;
+}
